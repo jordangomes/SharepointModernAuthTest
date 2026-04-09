@@ -1,0 +1,42 @@
+# .gitignore for SharePoint Modern Auth Test
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Tt]est[Rr]esult*/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet Packages
+*.nupkg
+# The packages folder can be ignored as of NuGet 2.7
+**/packages/*
+# Except for these files
+!**/packages/build/
+# Restore behavior
+project.lock.json
+project.assets.json
+
+# Certificates (CRITICAL: Do not commit private keys)
+*.pfx
+*.cer
+*.p12
+*.pem
+
+# User-specific files
+*.user
+*.userprefs
+
+# Mono auto generated files
+mono_crash.*
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
